@@ -1,0 +1,3 @@
+order_id,region,category,quantity,unit_price,unit_cost,returned,date,sales_amount
+TEST-001,East,Electronics,2,250,150,1,2026-01-10,
+TEST-002,East,Electronics,3,120,80,1,2026-01-15,
